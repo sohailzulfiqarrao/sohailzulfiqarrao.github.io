@@ -165,7 +165,8 @@
       { k: 'web gis', t: 'Lab 04 · GeoDjango with PostGIS (snapshot)', u: WG + 'lab-4-GeoDjango_Getting_Started/web/', w: 'django postgis admin api' },
       { k: 'ml', t: 'Assignment 01 · Evapotranspiration regression', u: ML + 'Assignments/Assignment%201/', w: 'mlr ndvi islamabad r2' },
       { k: 'ml', t: 'Assignment 02 · Clustering product offers', u: ML + 'Assignments/Assignment%202/', w: 'kmeans dbscan gmm tsne ari' },
-      { k: 'sam', t: 'Term project · Urban heat in Islamabad and Rawalpindi', u: BASE + 'sam-ms25igis-578135/Term%20Project/', w: 'lst landsat gwr hot spot ndvi' },
+      { k: 'sam', t: 'Term project · Urban heat in Islamabad and Rawalpindi', u: BASE + 'sam-ms25igis-578135/term-project/', w: 'lst landsat gwr hot spot ndvi' },
+      { k: 'sam', t: 'Spatial analysis labs 01 to 05', u: BASE + 'sam-ms25igis-578135/Labs/', w: 'geoda arcgis hot spot sampling forest' },
       { k: 'repo', t: 'Spatial analysis repository', u: 'https://github.com/sohailzulfiqarrao/sam-ms25igis-578135', w: 'source code gee python' },
       { k: 'repo', t: 'Web GIS repository', u: 'https://github.com/sohailzulfiqarrao/webgis-ms25igis-578135', w: 'source code' },
       { k: 'repo', t: 'Machine learning repository', u: 'https://github.com/sohailzulfiqarrao/aml-ms25igis-578135', w: 'source code notebooks' }

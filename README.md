@@ -28,7 +28,7 @@ in software development, GIS development, project management, data centre operat
 | Pipeline | Collect, store, serve, map, learn: how the two courses fit together |
 | Web GIS labs | Labs 1 to 4, from a first Leaflet map to Django on PostGIS |
 | Machine learning | Evapotranspiration regression and product-offer clustering, with their results |
-| Spatial analysis | Term project on urban heat in Islamabad and Rawalpindi |
+| Spatial analysis | Term project on urban heat in Islamabad and Rawalpindi, and five lab reports |
 | Stack | The tools the projects were built with |
 
 Press <kbd>Ctrl</kbd> + <kbd>K</kbd> (or <kbd>/</kbd>) for a quick jump to any section, lab or assignment.
