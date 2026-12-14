@@ -153,6 +153,7 @@
       { k: 'section', t: 'Pipeline', u: '#pipeline', w: 'how it fits together collect store serve map learn' },
       { k: 'section', t: 'Web GIS labs', u: '#webgis', w: 'leaflet django postgis maps' },
       { k: 'section', t: 'Machine learning assignments', u: '#ml', w: 'regression clustering notebooks' },
+      { k: 'section', t: 'Spatial analysis and modelling', u: '#sam', w: 'sam spatial regression gwr hot spot' },
       { k: 'section', t: 'The stack', u: '#stack', w: 'tools python qgis' },
       { k: 'section', t: 'About', u: '#about', w: 'sohail zulfiqar nust igis experience fast scholarship moit education' },
       { k: 'site', t: 'Web GIS hub', u: WG, w: 'labs all' },
@@ -164,6 +165,8 @@
       { k: 'web gis', t: 'Lab 04 · GeoDjango with PostGIS (snapshot)', u: WG + 'lab-4-GeoDjango_Getting_Started/web/', w: 'django postgis admin api' },
       { k: 'ml', t: 'Assignment 01 · Evapotranspiration regression', u: ML + 'Assignments/Assignment%201/', w: 'mlr ndvi islamabad r2' },
       { k: 'ml', t: 'Assignment 02 · Clustering product offers', u: ML + 'Assignments/Assignment%202/', w: 'kmeans dbscan gmm tsne ari' },
+      { k: 'sam', t: 'Term project · Urban heat in Islamabad and Rawalpindi', u: BASE + 'sam-ms25igis-578135/Term%20Project/', w: 'lst landsat gwr hot spot ndvi' },
+      { k: 'repo', t: 'Spatial analysis repository', u: 'https://github.com/sohailzulfiqarrao/sam-ms25igis-578135', w: 'source code gee python' },
       { k: 'repo', t: 'Web GIS repository', u: 'https://github.com/sohailzulfiqarrao/webgis-ms25igis-578135', w: 'source code' },
       { k: 'repo', t: 'Machine learning repository', u: 'https://github.com/sohailzulfiqarrao/aml-ms25igis-578135', w: 'source code notebooks' }
    ];

@@ -18,6 +18,7 @@ in software development, GIS development, project management, data centre operat
 |---|---|---|---|
 | Web GIS, Fall 2026 | Dr. Shahid Nawaz Khan | [webgis-ms25igis-578135](https://sohailzulfiqarrao.github.io/webgis-ms25igis-578135/) | [repository](https://github.com/sohailzulfiqarrao/webgis-ms25igis-578135) |
 | Applied Machine Learning, Fall 2026 | Dr Hammad Gilani | [aml-ms25igis-578135](https://sohailzulfiqarrao.github.io/aml-ms25igis-578135/) | [repository](https://github.com/sohailzulfiqarrao/aml-ms25igis-578135) |
+| Spatial Analysis and Modelling, Fall 2026 | Dr. Javed Iqbal | [sam-ms25igis-578135](https://sohailzulfiqarrao.github.io/sam-ms25igis-578135/) | [repository](https://github.com/sohailzulfiqarrao/sam-ms25igis-578135) |
 
 ## On the page
 
@@ -27,6 +28,7 @@ in software development, GIS development, project management, data centre operat
 | Pipeline | Collect, store, serve, map, learn: how the two courses fit together |
 | Web GIS labs | Labs 1 to 4, from a first Leaflet map to Django on PostGIS |
 | Machine learning | Evapotranspiration regression and product-offer clustering, with their results |
+| Spatial analysis | Term project on urban heat in Islamabad and Rawalpindi |
 | Stack | The tools the projects were built with |
 
 Press <kbd>Ctrl</kbd> + <kbd>K</kbd> (or <kbd>/</kbd>) for a quick jump to any section, lab or assignment.
